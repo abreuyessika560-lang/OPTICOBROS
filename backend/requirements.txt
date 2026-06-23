@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+asyncpg
+alembic
+passlib[bcrypt]
+python-jose[cryptography]
+cryptography
+pyotp
+qrcode[pil]
+fpdf2
+fastapi-mail
+pytest
+pytest-asyncio
+httpx
+python-dotenv
